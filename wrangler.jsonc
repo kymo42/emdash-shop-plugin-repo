@@ -2,11 +2,12 @@
   "name": "emdash-shop-plugin",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-04-13",
+  "compatibility_flags": ["nodejs_compat"],
   "d1_databases": [
     {
       "binding": "EMDASH_DB",
       "database_name": "emdash-shop-db",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID"
+      "database_id": "9fe8bf35-f0b6-4702-9e24-74a31d3d42c5"
     }
   ],
   "routes": [
